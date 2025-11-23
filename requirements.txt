@@ -1,0 +1,14 @@
+# Web API
+fastapi
+uvicorn[standard]
+
+# Database
+psycopg2-binary
+
+# LangChain + OpenAI + Postgres vector store
+langchain
+langchain-openai
+langchain-postgres
+
+# Env var / config handling
+python-dotenv
